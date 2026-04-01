@@ -1,0 +1,49 @@
+/* Butun sahifa */
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #f5f5f5;
+}
+
+/* Cardlar joylashadigan konteyner */
+#container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+/* Har bir card */
+.card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 16px;
+    min-width: 200px;
+}
+
+/* Card sarlavhasi */
+.card h3 {
+    margin: 0 0 12px 0;
+    font-size: 16px;
+    color: #333;
+}
+
+/* Jadval */
+.card table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Jadval katakchalari */
+.card td {
+    padding: 5px 10px;
+    border: 1px solid #eee;
+    font-size: 14px;
+}
+
+/* Natija ustuni (o'ng tomon) */
+.card td:last-child {
+    font-weight: bold;
+    color: #1a73e8;
+    text-align: center;
+}
